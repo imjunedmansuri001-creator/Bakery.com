@@ -1,0 +1,57 @@
+section{
+    margin: 10vh 0;
+}
+
+.about .banner{
+    background:linear-gradient(rgba(0, 0, 0, 0.005), rgba(0, 0, 22, 0.115)),  url(../img/Rustic\ bread\ and\ bakery\ wood\ background\ _\ Premium\ Photo.jpg)no-repeat center fixed;
+    background-size: cover;
+    height:40vh;   
+}
+
+.card .card-btns{
+    transform:translatex(5rem);
+    opacity: 0;
+    transition: .5s all ease-in;
+    
+}
+
+.card:hover .card-btns{
+    transform:translatex(0);
+    opacity: 1;
+}
+
+.card .card-btn{
+    transform: translateY(5rem);
+    opacity: 0;
+    transition: .5s all ease-in;
+    
+}
+
+.card:hover .card-btn{
+    transform: translateY(0);
+    opacity: 1;
+}
+
+body{
+    background-color:blanchedalmond;
+    box-sizing: border-box !important;
+    overflow-x: hidden;
+}
+
+ h1{
+    color:black;
+}
+
+
+    
+
+
+
+    
+
+
+
+
+
+
+
